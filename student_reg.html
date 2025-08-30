@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>STUDENT REGISTRATION</title>
+</head>
+<style>
+    .Theader {
+        background-color: rgb(177, 177, 31);
+    }
+    .dt {
+        background-color: rgb(0, 255, 0);
+    }
+</style>
+<body>
+    <h1>Student Registration Portal</h1>
+    <p>
+        Review the available courses in the table below, then complete the 
+        registration form.
+    </p>
+
+    <h2>Available Courses</h2>
+    <table border="1" width="100%" >
+        <caption>
+            Computer Science Department Courses - A. Y. 2026
+        </caption>
+        <tr class="Theader">
+            <th rowspan="2">Course Code</th>
+            <th rowspan="2">Course Name</th>
+            <th colspan="2">Schedule</th>
+        </tr>
+        <tr class="dt">
+            <th>Day</th>
+            <th>Time</th>
+        </tr>
+        <tr>
+            <td>CS101</td>
+            <td>Introduction to Programming</td>
+            <td>Mon & Wed</td>
+            <td>9:00-10:00 AM</td>
+        </tr>
+        <tr>
+            <td>CS102</td>
+            <td>Web Development Basics</td>
+            <td>Tue & Thu</td>
+            <td>7:00-9:00 AM</td>
+        </tr>
+        <tr>
+            <td>CS103</td>
+            <td>Information Management</td>
+            <td rowspan="2">Fri</td>
+            <td>12:00-3:00 PM</td>
+        </tr>
+        <tr>
+            <td>CS104</td>
+            <td>Computer Networks</td>
+            <td>10:00-11:00 AM</td>
+        </tr>
+    </table>
+
+    <form action="./submitted.html" method="post">
+        <fieldset>
+            <legend>
+                <h2>Registration Form</h2>
+            </legend>
+
+            <label for="name">Full Name:</label>
+            <input 
+            id="name" 
+            name="name" 
+            type="text" 
+            placeholder="Lname, Fname, M.I"
+            required
+            />
+            <br />
+            <br />
+            
+            <label for="email">Email Address:</label>
+            <input 
+            type="email" 
+            id="email" 
+            name="email" 
+            placeholder="email@example.com" 
+            required
+            />
+            <br />
+            <br />
+
+            <!-- RADIO BUTTON -->
+            <p>Year Level:</p>
+            <input type="radio" name="year" id="first" value="1st Year" required>
+            <label for="first">1st Year</label><br />
+            <input type="radio" name="year" id="second" value="2nd Year" >
+            <label for="second">2nd Year</label><br />
+            <input type="radio" name="year" id="third" value="3rd Year" >
+            <label for="third">3rd Year</label><br />
+            <input type="radio" name="year" id="fourth" value="4th Year" >
+            <label for="fourth">4th Year</label><br />
+
+            <!-- CHECKBOXES -->
+            <p>Preffered Study Mode: (Optional)</p>
+            <input type="checkbox" id="online" name="mode" value="online" />
+            <label for="online ">Online</label><br />
+            <input type="checkbox" id="on-site" name="mode" value="On-site" />
+            <label for="on-site ">On-site</label>
+            <br />
+            <br />
+
+            <!-- DRAGDOWN -->
+            <label for="course">Select Course</label>
+            <select name="course" id="course" required>
+               <option value="">--Choose a Course--</option>
+               <option value="CS101">CS101 - Introduction to Programming </option>
+               <option value="CS102">CS102 - Web Development Basics </option>
+               <option value="CS103">CS103 - Information Management </option>
+               <option value="CS104">CS104 - Computer Networks </option>
+            </select>
+            <br />
+            <br />
+
+            <!-- TEXT AREA -->
+            <label for="comments">Additional Note:</label>
+            <textarea 
+            name="comments" 
+            id="comments" 
+            rows="4" 
+            cols="40" 
+            placeholder="Enter any additional requests or notes..." 
+            ></textarea>
+            <br />
+            <br />
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </fieldset>
+    </form>
+</body>
+</html>
